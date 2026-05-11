@@ -1,0 +1,12 @@
+{
+  "name": "apexgateway",
+  "version": "1.0.0",
+  "description": "Production-grade API gateway with circuit breaking, adaptive rate limiting, and multi-strategy load balancing",
+  "main": "src/gateway.js",
+  "scripts": {
+    "test": "node tests/gateway.test.js",
+    "start": "node index.js"
+  },
+  "keywords": ["api-gateway", "circuit-breaker", "rate-limiter", "load-balancer", "proxy"],
+  "license": "MIT"
+}
